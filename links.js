@@ -8,7 +8,7 @@ const GROUPS=[
   {id:"teacher",title:"교사 연수",note:"함께 들은 AI 연수 자료",color:"teal"}
 ];
 const LINKS=[
-  {group:"rpg",title:"젖은 발자국",work:"「장화홍련전」의 짜임을 빌린 괴담 추리",desc:"새로 부임한 현감이 되어 증언의 모순을 찌르고 말의 속뜻을 듣는 추리 게임. 화법·독서(추론하며 듣기) 4차시용, AI 자유 심문 포함.",url:"https://519-tn2020-71-bit.github.io/janghwa/",img:"https://519-tn2020-71-bit.github.io/janghwa/art/cover.jpg",date:"2026-10"},
+  {group:"rpg",title:"젖은 발자국",work:"「장화홍련전」의 짜임을 빌린 괴담 추리",desc:"새로 부임한 현감이 되어 증언의 모순을 찌르고 말의 속뜻을 듣는 추리 게임. 화법·독서(추론하며 듣기) 4차시용, AI 자유 심문 포함.",url:"https://519-tn2020-71-bit.github.io/wet-footprints/",img:"https://519-tn2020-71-bit.github.io/wet-footprints/art/cover.jpg",date:"2026-10"},
   {group:"rpg",title:"피리 소리, 바다 건너",work:"고전 소설 「최척전」",desc:"전쟁이 흩어 놓은 가족이 지도 위를 건너 다시 모이기까지. 최척 편 6장, 옥영 편 6장.",url:"https://519-tn2020-71-bit.github.io/choicheok/",img:"https://519-tn2020-71-bit.github.io/choicheok/art/cover.jpg",date:"2026-10"},
   {group:"rpg",title:"연광정의 북소리",work:"고전 소설 「옥단춘전」",desc:"저버린 약속과 지킨 믿음. 이혈룡 편 6장, 옥단춘 편 4장.",url:"https://519-tn2020-71-bit.github.io/okdanchun/",img:"https://519-tn2020-71-bit.github.io/okdanchun/art/cover.jpg",date:"2026-10"},
   {group:"rpg",title:"풍운의 증표",work:"고전 소설 「장풍운전」",desc:"흩어진 가족이 증표로 다시 모이기까지. 장풍운 편 6장, 이경패 편 4장.",url:"https://519-tn2020-71-bit.github.io/jangpungun/",img:"https://519-tn2020-71-bit.github.io/jangpungun/art/cover.jpg",date:"2026-10"},
