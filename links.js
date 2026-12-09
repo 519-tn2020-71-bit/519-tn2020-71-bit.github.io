@@ -19,6 +19,7 @@ const LINKS=[
   {group:"event",title:"AI 윈터 페스타",work:"학교 AI 축제 · 체험판",desc:"축제 지도를 따라 웹툰·추리 게임·댓글 렌즈·프레임 렌즈·웹앱 설계·감사 엽서 같은 부스를 돌며 도장을 모으는 학교 AI 축제를 누구나 해 볼 수 있게 따로 연 체험판이에요. 기록은 체험판에만 남아 실제 행사와 섞이지 않아요. AI 기능은 연습 모드로, 댓글 렌즈는 미리 모아 둔 예시 영상으로 돌아가요.",test:["학생: 학번 아무거나(예 1101) 또는 [아무 학번으로 체험하기]","선생님: [선생님 참여] → 이름 체험교사 · PIN 0000","관리: 비밀번호 demo (#teacher, /card/admin)"],url:"https://ai-winter-festa-demo.jihan10.workers.dev/",date:"2026-12"},
   {group:"event",title:"스물여덟 자의 비밀",work:"한글날 행사",desc:"집현전 막내 학사가 되어, 훈민정음이 태어나는 순간을 지켜봅니다.",url:"https://519-tn2020-71-bit.github.io/hangeul/",img:"https://519-tn2020-71-bit.github.io/hangeul/art/cover.jpg",date:"2026-10"},
 
+  {group:"class",title:"이춘풍전 줄거리 웹툰",work:"고전 소설 「이춘풍전」 · 세로 웹툰 5화",desc:"방탕한 남편 이춘풍과 남장을 하고 평양으로 간 아내의 이야기를 휴대폰으로 읽는 세로 웹툰이에요. 들어가서 1~5화 중 보고 싶은 화를 골라요.",url:"https://519-tn2020-71-bit.github.io/webtoon/",img:"https://519-tn2020-71-bit.github.io/webtoon/c2.jpg",date:"2026-12"},
   {group:"class",title:"말 정리정돈",work:"품사·형태소 분류",desc:"낱말을 품사와 형태소로 나누어 정리정돈하며 익히는 모둠 활동 앱.",url:"https://pos-sorting-app-1775129269.web.app/",
    test:["교사: 아이디 teacher1 · 비밀번호 1234","학생: 코드 NH4XM · 모둠명 1모둠"],date:"2026-11"},
   {group:"class",color:"pink",title:"사회 문제 알리는 영상전",work:"수업 예시 · 영상전",desc:"사회 문제를 알리는 영상을 모아 보는 전시관.",url:"https://files-mentioned-by-the-user-codex-blond.vercel.app/",date:"2026-11"},
