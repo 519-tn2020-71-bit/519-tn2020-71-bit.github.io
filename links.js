@@ -18,8 +18,6 @@ const LINKS=[
   {group:"event",title:"진짜를 가려라",work:"AI 판별 9일 챌린지 · 체험판",desc:"AI 글·사진·영상을 가려내는 9일 학급 대항 챌린지를 누구나 해 볼 수 있게 만든 체험판이에요. 기록은 보는 사람의 브라우저에만 남아 실제 행사와 섞이지 않아요. 왼쪽 아래 [체험판] 단추로 날짜를 옮길 수 있어요.",test:["학생: 학번 1101 · PIN 0000","담임: teacher1-1 · PIN 000000 (/teacher)","관리 교사: 비밀번호 demo (/teacher)"],url:"https://ai-check-demo.jihan10.workers.dev/",date:"2026-11"},
   {group:"event",title:"AI 윈터 페스타",work:"학교 AI 축제 · 체험판",desc:"축제 지도를 따라 웹툰·추리 게임·댓글 렌즈·프레임 렌즈·웹앱 설계·감사 엽서 같은 부스를 돌며 도장을 모으는 학교 AI 축제를 누구나 해 볼 수 있게 따로 연 체험판이에요. 기록은 체험판에만 남아 실제 행사와 섞이지 않아요. AI 기능은 연습 모드로, 댓글 렌즈는 미리 모아 둔 예시 영상으로 돌아가요.",test:["학생: 학번 아무거나(예 1101) 또는 [아무 학번으로 체험하기]","선생님: [선생님 참여] → 이름 체험교사 · PIN 0000","관리: 비밀번호 demo (#teacher, /card/admin)"],url:"https://ai-winter-festa-demo.jihan10.workers.dev/",date:"2026-12"},
   {group:"event",title:"스물여덟 자의 비밀",work:"한글날 행사",desc:"집현전 막내 학사가 되어, 훈민정음이 태어나는 순간을 지켜봅니다.",url:"https://519-tn2020-71-bit.github.io/hangeul/",img:"https://519-tn2020-71-bit.github.io/hangeul/art/cover.jpg",date:"2026-10"},
-  {group:"event",color:"pink",title:"AI 탐구 연구비",work:"유료 AI 크레딧 지원 프로그램",desc:"학교가 가진 유료 AI 크레딧을, 탐구 계획서·중간 보고·결과 보고를 낸 학생에게 연구비처럼 나눠 줘요. AI 답은 검증표로 꼭 확인하고, 결과는 탐구 서가에 책처럼 꽂아 누구나 볼 수 있게 공개해요.",url:"https://ai-tamgu-credit.jihan10.workers.dev/",date:"2026-12"},
-  {group:"event",color:"amber",title:"종이에서 튀어나와!",work:"축제 부스 예시 작품",desc:"축제 부스에서 보여 준 예시 작품이에요. 종이에 그린 주인공·적·모을 것을 휴대폰으로 찍으면 옆으로 달리는 발판 게임의 그림이 됩니다.",url:"https://paper-pop-game.jihan10.workers.dev/",date:"2026-11"},
 
   {group:"class",title:"말 정리정돈",work:"품사·형태소 분류",desc:"낱말을 품사와 형태소로 나누어 정리정돈하며 익히는 모둠 활동 앱.",url:"https://pos-sorting-app-1775129269.web.app/",
    test:["교사: 아이디 teacher1 · 비밀번호 1234","학생: 코드 NH4XM · 모둠명 1모둠"],date:"2026-11"},
