@@ -24,5 +24,6 @@ const LINKS=[
    test:["교사: 아이디 teacher1 · 비밀번호 1234","학생: 코드 NH4XM · 모둠명 1모둠"],date:"2026-11"},
   {group:"class",color:"pink",title:"사회 문제 알리는 영상전",work:"수업 예시 · 영상전",desc:"사회 문제를 알리는 영상을 모아 보는 전시관.",url:"https://files-mentioned-by-the-user-codex-blond.vercel.app/",date:"2026-11"},
   {group:"class",color:"teal",title:"뉴스레터",work:"수업 예시 · 뉴스레터",desc:"뉴스레터를 읽을 수 있는 페이지.",url:"https://script.google.com/macros/s/AKfycbwn8-nPNz1UzuCzcu9MrwgIUgd1F_WbyRVvoBWCnFbg1zuyOkBV8lId5U5d3FAXm6KtDQ/exec",date:"2026-11"},
-  {group:"teacher",color:"teal",title:"AI 연수 자료 모음",work:"교사 연수",desc:"2026년에 함께 들은 AI 연수 14개의 자료와 참고 링크. 주제로 거르거나 찾아볼 수 있어요.",url:"https://519-tn2020-71-bit.github.io/yeonsu/",date:"2026-11"}
+  {group:"teacher",color:"teal",title:"AI 연수 자료 모음",work:"교사 연수",desc:"2026년에 함께 들은 AI 연수 14개의 자료와 참고 링크. 주제로 거르거나 찾아볼 수 있어요.",url:"https://519-tn2020-71-bit.github.io/yeonsu/",date:"2026-11"},
+  {group:"teacher",color:"teal",title:"강원아이로 따라 하기",work:"교사 연수 · 강원아이로",desc:"로그인부터 통합학습창, AI 서술형 평가, AI 진학 컨설팅까지 실제 화면에 누를 곳을 번호로 짚은 튜토리얼. 연수장 화면과 혼자 해 보기를 함께 담았어요.",url:"https://519-tn2020-71-bit.github.io/airo-tutorial/",date:"2026-12"}
 ];
